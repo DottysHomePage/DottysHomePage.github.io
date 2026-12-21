@@ -13,8 +13,17 @@
         <option class="page-build themeSelectDropdownOptionColor" value="hacker">Hacker Green </option>
     </select>
     <hr class="page-build hr">
+    <!-- The normal page things or whatever. -->
+
+
     <p>Universal Redirector.</p>
-    
+    <button class="elementBackgrownColor" id="RandomMarkDown">RandomMarkDown.</button><br>
+    <br>
+    <button class="elementBackgrownColor" id="YoutubeTroll">YoutubeTroll</button><br>
+    <br>
+    <button class="elementBackgrownColor" id="RandomDownloadButtons">RandomDownloadButtons</button>
+
+
     <!-- Leave elements in class "page-build" as they are.
     Its used for the bottom block.
     And spacing for it so element dont hide behind it -->
@@ -25,6 +34,14 @@
     <!-- The rest under this is just script and css.
     Leave the ID's that are connected to the elements from class "page-build" as they are too. -->
     <script>
+        document.getElementById("RandomMarkDown").addEventListener("click", ()=>OpenPage("RandomMarkDown.md"));
+        document.getElementById("YoutubeTroll").addEventListener("click", ()=>OpenPage("https://YoutubeTroll.github.io"));
+        document.getElementById("RandomDownloadButtons").addEventListener("click", ()=>OpenPage("https://RandomDownloadButtons.github.io"));
+        
+        function OpenPage(Page){
+            window.location.href=Page;
+        }
+
 
         // Daner zone don't touch.
         const themes={
@@ -87,6 +104,9 @@
         }
         .hr{
             border-color: var(--hrColor);
+        }
+        .elementBackgrownColor{
+            background-color: var(--themeSelectDropdownColor);
         }
         /* Daner zone over. */
     </style>
