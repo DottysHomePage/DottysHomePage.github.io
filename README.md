@@ -1,4 +1,4 @@
 # The homepage of my websites
 It contains:
-- Random Stuff(This is just for fun).
+- Random Stuff(Local to this page.)(This is just for fun).
 - Redirects To My Websites.
